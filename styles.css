@@ -454,7 +454,7 @@ button, input, textarea, select {
     padding: 40px 4%;
     background:
         linear-gradient(rgba(0,0,0,.94),rgba(0,0,0,.96)),
-        url("assets/truck.jpeg") center/cover;
+        url("truck.jpeg") center/cover;
     display: grid;
     grid-template-columns: 1fr 1.5fr 2fr;
     gap: 22px;
